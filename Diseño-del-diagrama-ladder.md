@@ -35,3 +35,8 @@ Este proceso secundario únicamente sirve para prender el led indicador del func
 ![image](https://github.com/SebastianGuevara/PARCIAL2-PROCESOETIQUETAMIENTO/assets/78441763/50020dbf-934f-4774-bc53-4c5df66b1a33)
 
 Finalmente, este segundo proceso secundario, principalmente sirve para activar el led que indica que el sistema esta en reposo. Esto se hace mediante dos contactos en paralelos: IR4 y STOP, ya que se necesita asegurar que el sistema este apagado o que STOP este oprimido. Cuando alguna de las dos situaciones anteriores ocurre las bobinas se activan, haciendo que el led de reposo se active, se asegura que la banda transportadora, motor de etiquetado y IR4 se reinicien. Como comentario adicional en este proceso la razón por la cual se añadió IR5 a esta etapa es porque sin este el output 0 no se reiniciaba, no estamos seguros si es por un error del software o por otro motivo.
+
+# Diagrama completo
+Finalmente así quedaría todo el diagrama:
+
+INSERTAR DIAGRAMA
