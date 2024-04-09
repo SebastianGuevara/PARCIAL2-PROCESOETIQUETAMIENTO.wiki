@@ -1,1 +1,0 @@
-https://github.com/SebastianGuevara/PARCIAL2-PROCESOETIQUETAMIENTO/wiki/_Footer/_history
